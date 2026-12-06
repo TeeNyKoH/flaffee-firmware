@@ -112,8 +112,9 @@ footer a { color: var(--ink2); margin-left: 18px; }
 .store {
   position: relative; display: inline-flex; flex-direction: column; justify-content: center; line-height: 1.05;
   background: #0c0a08; color: #fff; border-radius: 14px; padding: 9px 22px 9px 22px; min-width: 176px; height: 58px;
-  border: 1px solid rgba(255, 255, 255, 0.22); cursor: default; opacity: 0.92;
+  border: 1px solid rgba(255, 255, 255, 0.22); cursor: pointer; text-decoration: none;
 }
+a.store:hover { transform: translateY(-2px); }
 .store-top { font-size: 11px; letter-spacing: 0.02em; opacity: 0.85; }
 .store-main { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
 .chip {
